@@ -45,22 +45,40 @@ export default function Home() {
                 decisions.
               </p>
 
-              <div className="mt-8 flex flex-wrap gap-4">
-                <Link
-                  href="/experience"
-                  className="rounded-full border border-cyan-500/50 px-5 py-3 text-sm font-semibold text-cyan-300 transition hover:bg-cyan-950/40 hover:text-white"
-                >
-                  Explore AI in Practice →
-                </Link>
+               <p className="mt-5 max-w-3xl leading-relaxed text-slate-300">
+                  My current work includes developing <span className="font-semibold text-white">Guided Intelligence</span>,
+                  an emerging discipline focused on preserving organizational understanding
+                  and applying it consistently across people, software, and AI. The public
+                  Handbook, Research Library, and Proof Space document this work as it
+                  continues to evolve.
+              </p>
 
-<Link
-  href="/experience/professional-journey#product-lifecycle"
-  className="inline-flex items-center rounded-full border border-cyan-500/40 px-6 py-3 font-semibold text-cyan-300 transition hover:border-cyan-400 hover:bg-cyan-500/10"
->
-  Explore the Product Lifecycle →
-</Link>
+<div className="mt-8 flex flex-wrap gap-4">
+  <Link
+    href="/experience"
+    className="inline-flex items-center rounded-full border border-cyan-500/40 px-6 py-3 font-semibold text-cyan-300 transition hover:border-cyan-400 hover:bg-cyan-500/10"
+  >
+    Explore AI in Practice →
+  </Link>
+
+  <Link
+    href="/experience/professional-journey"
+    className="inline-flex items-center rounded-full border border-cyan-500/40 px-6 py-3 font-semibold text-cyan-300 transition hover:border-cyan-400 hover:bg-cyan-500/10"
+  >
+    Explore the Product Lifecycle →
+  </Link>
+
+  <Link
+    href="https://getsalara.com"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-flex items-center rounded-full border border-cyan-500/40 px-6 py-3 font-semibold text-cyan-300 transition hover:border-cyan-400 hover:bg-cyan-500/10"
+  >
+    Explore Guided Intelligence →
+  </Link>
+</div>
+
               </div>
-            </div>
           </section>
 
 <section className="mt-24 space-y-12">

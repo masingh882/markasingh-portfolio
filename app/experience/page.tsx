@@ -2,6 +2,19 @@ import Link from "next/link";
 import SiteNav from "../components/SiteNav";
 
 const caseStudies = [
+
+  {
+  title: "GetSALARA",
+  label: "Guided Intelligence",
+  href: "https://getsalara.com",
+  challenge:
+    "Organizations repeatedly lose understanding across documents, conversations, policies, systems, and people. As a result, they spend time and money rediscovering and reinterpreting what they already know.",
+  approach:
+    "Developing Guided Intelligence as an emerging discipline and SALARA as its reference implementation—focused on transforming organizational knowledge into governed, reusable Organizational Intelligence that can be applied consistently across people, software, workflows, and AI.",
+  outcome:
+    "Created a public educational foundation—including the Guided Intelligence Handbook, Research Library, and Proof Space—to explain the discipline, demonstrate its application, and document the continuing evolution of the reference implementation.",
+},
+
   {
     title: "Gallivanting Travel",
     label: "Customer Engagement",
@@ -109,13 +122,57 @@ export default function ExperiencePage() {
 Today&apos;s technology landscape is shaped by AI, but the challenge remains the same: understanding the problem before implementing the solution. Business value still depends on understanding the problem, creating clarity, and executing with discipline. Throughout my career, I have helped organizations navigate successive waves of technology transformation—from enterprise infrastructure and observability to cybersecurity, cloud, customer engagement, and now AI-assisted business workflows.
           </p>
 
-          <p className="mt-4 max-w-4xl text-base leading-7 text-slate-300">
-            I do not view AI as a replacement for expertise. I view it as an
-            execution multiplier: a way to accelerate research, communication,
-            workflow design, content development, prototyping, and business
-            operations so people can spend more time making better decisions.
-          </p>
+<p className="mt-4 max-w-4xl text-base leading-7 text-slate-300">
+  I do not view AI as a replacement for expertise. I view it as an{" "}
+  <span className="font-semibold text-white">
+    execution multiplier
+  </span>
+  : a way to accelerate research, communication, workflow design,
+  content development, prototyping, and business operations so people
+  can spend more time making better decisions.
+</p>
         </section>
+
+<section className="mx-auto mt-16 max-w-5xl">
+  <div className="rounded-2xl border border-cyan-500/30 bg-cyan-950/20 p-6">
+    <p className="mb-3 text-xs font-semibold uppercase tracking-[0.35em] text-cyan-400">
+      My Approach
+    </p>
+
+    <h2 className="text-2xl font-bold text-white">
+      Understand First. Apply AI With Purpose.
+    </h2>
+
+    <p className="mt-4 max-w-4xl text-sm leading-7 text-slate-300">
+Technology changes. Business objectives remain remarkably consistent. Every meaningful engagement begins by understanding the business problem before selecting the technology.
+    </p>
+
+    <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      {[
+        "Understand",
+        "Create Clarity",
+        "Design",
+        "Apply AI",
+        "Execute",
+        "Measure",
+        "Improve",
+      ].map((step) => (
+        <div
+          key={step}
+          className="rounded-xl border border-slate-700/70 bg-slate-900/70 px-4 py-3 text-sm font-semibold text-white"
+        >
+          {step}
+        </div>
+      ))}
+    </div>
+
+    <p className="mt-6 max-w-4xl text-sm leading-7 text-slate-300">
+      AI is not the starting point. It becomes valuable after the problem is
+      clearly understood, the desired outcome is defined, and the workflow is
+      designed around better human decisions.
+    </p>
+  </div>
+</section>
 
         <section className="mx-auto mt-16 max-w-5xl">
           <div className="rounded-2xl border border-cyan-500/30 bg-cyan-950/20 p-6">
@@ -124,14 +181,15 @@ Today&apos;s technology landscape is shaped by AI, but the challenge remains the
             </p>
 
             <h2 className="text-2xl font-bold text-white">
-              Three Innitiatives. One Consistent Philosophy.
+              Four Initiatives. One Operating Model.
             </h2>
 
             <p className="mt-4 max-w-4xl text-sm leading-6 text-slate-300">
-              The projects below are not presented as developer portfolio
-              pieces. They are business case studies showing how customer
-              understanding, modern tools, AI-assisted workflows, and practical
-              execution can be combined to solve real problems.
+The projects below are not presented as developer portfolio
+pieces. They are business case studies showing how customer
+understanding, structured guidance, modern technology,
+AI-assisted workflows, and practical execution can be combined
+to solve real business problems.
             </p>
           </div>
         </section>
@@ -322,20 +380,20 @@ Today&apos;s technology landscape is shaped by AI, but the challenge remains the
         answer:
           "I view AI as an execution multiplier rather than a replacement for expertise. It accelerates research, communication, documentation, workflow design, software development, and business operations while allowing people to spend more time applying judgment, experience, and strategic thinking. The goal is better decisions—not simply more automation.",
       },
-      {
-        question: "Why are Gallivanting Travel and Mrs. Clean featured here?",
-        answer:
-          "These businesses demonstrate how the same principles can be applied across different industries. Each project begins with understanding the business problem, creating clarity, applying modern technology appropriately, and improving customer experiences. They serve as practical implementations of the ideas presented throughout this platform.",
-      },
+{
+  question: "Why are GetSALARA, Gallivanting Travel, and Mrs. Clean featured here?",
+  answer:
+    "These initiatives demonstrate how the same operating principles can be applied across different kinds of work. GetSALARA explores how organizations preserve and apply understanding, while Gallivanting Travel and Mrs. Clean show those principles in customer experience and business formation. Each begins with understanding the problem, creating clarity, applying technology appropriately, and enabling better decisions.",
+},
       {
         question: "What is the common thread throughout your career?",
         answer:
           "The technologies have changed dramatically—from client/server infrastructure to cloud computing, cybersecurity, enterprise SaaS, and artificial intelligence. The underlying challenge has remained consistent: helping organizations understand complexity, align stakeholders, and confidently move toward better decisions.",
       },
-      {
-        question: "Where does this lead?",
-answer:
-  "This platform continues to evolve as I explore the intersection of technology, AI, customer engagement, and professional representation. As meaningful results emerge—from more accurate AI understanding to stronger professional conversations—they become part of the platform itself.\n\nMy long-term goal extends beyond documenting my own career. I believe every professional will eventually need to understand how AI interprets their digital presence, and I intend to document what works along the way.",
+{
+  question: "Where does this lead?",
+  answer:
+    "This platform continues to evolve as I explore the intersection of technology, Guided Intelligence, AI, customer engagement, and professional representation. As meaningful results emerge—from more accurate AI understanding to stronger professional conversations—they become part of the platform itself.\n\nMy long-term goal extends beyond documenting my own career. I believe every professional will eventually need to understand how AI interprets their digital presence, and I intend to document what works along the way.",
 },
     ].map((item) => (
       <details
@@ -358,6 +416,42 @@ answer:
   </div>
 </section>
 
+<section className="mx-auto mt-16 max-w-5xl">
+  <div className="rounded-2xl border border-cyan-500/30 bg-cyan-950/20 p-8">
+    <p className="mb-3 text-xs font-semibold uppercase tracking-[0.35em] text-cyan-400">
+      Looking Ahead
+    </p>
+
+    <h2 className="text-3xl font-bold text-white">
+      Technology Will Continue to Change.
+    </h2>
+
+    <p className="mt-6 max-w-4xl text-lg leading-8 text-slate-300">
+      Every generation experiences a new wave of technology—from client/server
+      computing and the internet to cloud, cybersecurity, and now artificial
+      intelligence. While the tools continue to evolve, the underlying business
+      challenge remains remarkably consistent.
+    </p>
+
+    <p className="mt-6 max-w-4xl text-lg leading-8 text-slate-300">
+      Organizations still need people who can understand complexity, create
+      clarity, align stakeholders, and guide successful adoption. Throughout my
+      career, that has been the common thread connecting customer support,
+      engineering collaboration, enterprise solutions, leadership, and today&apos;s
+      AI-assisted business workflows.
+    </p>
+
+    <div className="mt-8 rounded-xl border border-slate-700/70 bg-slate-900/70 p-6">
+      <p className="text-xl font-semibold text-white">
+        Understand.
+        <br />
+        Create clarity.
+        <br />
+        Enable Action.
+      </p>
+    </div>
+  </div>
+</section>
 
         <section className="mx-auto mt-12 max-w-5xl border-t border-slate-800 pt-8">
           <p className="mb-5 text-sm font-semibold uppercase tracking-[0.25em] text-cyan-400">

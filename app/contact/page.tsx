@@ -178,6 +178,17 @@ Let&apos;s Start the{" "}
               markasingh.com ↗
             </a>
           </p>
+                      <p>
+              Guided Intelligence:{" "}
+              <a
+                href="https://getsalara.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-cyan-300 transition hover:text-cyan-200"
+              >
+                getsalara.com ↗
+              </a>
+            </p>
         </div>
       </div>
 
