@@ -1,105 +1,110 @@
-# Mark A. Singh — Professional Portfolio
+# MarkASingh.com — Professional Portfolio
 
-Modern web technologies supporting executive storytelling, technical leadership, and customer engagement.
+Professional portfolio showcasing enterprise solutions engineering, technical leadership, Guided Intelligence, and modern software development.
 
 **Live Site:** https://www.markasingh.com
 
 ---
 
-## Overview
+# Overview
 
 This repository contains the source code for my professional portfolio website.
 
-Rather than serving as a traditional résumé, the site demonstrates how I approach technology leadership by connecting customer needs, business strategy, and modern software platforms.
+Rather than functioning as a traditional résumé, the site demonstrates how I connect enterprise technology, customer outcomes, and modern software engineering.
 
-The portfolio showcases experience spanning:
+The portfolio documents more than two decades of experience across:
 
 - Enterprise Solutions Engineering
 - Technical Leadership
+- Cybersecurity
 - Customer Success
-- AI-assisted Workflow Design
-- Modern Web Technologies
-- Executive Communication
+- AI & Guided Intelligence
+- Modern Software Development
 
 ---
 
-## Technology Stack
+# Purpose
+
+The portfolio is designed to demonstrate both professional experience and continued technical growth.
+
+It combines executive storytelling with modern web technologies to showcase:
+
+- Customer-first technical leadership
+- Enterprise architecture thinking
+- AI-enabled workflow design
+- Modern full-stack application development
+- Continuous learning and technical curiosity
+
+---
+
+# Technology Stack
 
 - Next.js 16
 - React 19
 - TypeScript
 - Tailwind CSS 4
-- Vercel Hosting
+- Vercel
 - Vercel Analytics
 
 ---
 
-## Purpose
-
-This project demonstrates practical technical fluency with modern development tools while highlighting over two decades of experience helping organizations adopt and operationalize technology.
-
-It is intended to complement—not replace—traditional leadership experience by showing familiarity with today's application development ecosystem and AI-enabled workflows.
-
----
-
-## Featured Topics
+# Featured Areas
 
 - Enterprise Solutions Engineering
-- Customer-Centric Technical Leadership
-- AI Workflow Design
-- Technology Adoption
-- Cross-functional Leadership
-- Customer & Engineering Alignment
-- Guided Decision Frameworks
+- Guided Intelligence
+- Organizational Intelligence
+- Enterprise Architecture
+- Customer Success
+- Technical Leadership
+- AI-assisted Workflows
+- Modern Web Development
 
 ---
 
-## Related Projects
+# Related Projects
 
-### Mark A. Singh Portfolio
+## SALARA
 
-https://www.markasingh.com
+https://www.getsalara.com
 
-Professional leadership portfolio focused on enterprise technology, customer strategy, and AI-enabled business transformation.
+A deterministic Organizational Intelligence platform that enables organizations to acquire, govern, compile, publish, activate, and continuously evolve governed Organizational Intelligence.
 
 ---
 
-### Gallivanting Travel
+## Gallivanting Travel
 
 https://www.gallivantingtravel.com
 
-A modern travel advisory platform demonstrating guided customer experiences, workflow orchestration, and practical AI-assisted engagement.
+A customer-facing Guided Intelligence application demonstrating practical organizational guidance and intelligent travel experiences.
 
 ---
 
-## Current Areas of Interest
+## GitHub Profile
 
-- Applied Artificial Intelligence
-- API-driven Workflows
-- Enterprise Architecture
-- Customer Experience
-- Solutions Engineering Leadership
-- Technical Enablement
-- Business Process Automation
+https://github.com/masingh882
+
+My primary GitHub profile, featuring open-source projects, technical experiments, and ongoing development work.
 
 ---
 
-## About Me
+# About Me
 
-My career has spanned enterprise software, technical support leadership, solutions engineering, cybersecurity, customer success, and entrepreneurship.
+My career has spanned enterprise software, solutions engineering, cybersecurity, customer-facing technical leadership, and entrepreneurship.
 
-Today I'm focused on how AI, automation, and thoughtful workflow design can help organizations improve customer engagement and decision-making while keeping people at the center of the process.
-
----
-
-## Connect
-
-🌐 https://www.markasingh.com
-
-💼 https://www.linkedin.com/in/markasingh
-
-📅 https://calendly.com/markasingh
+Today I focus on helping organizations preserve understanding, govern knowledge, and apply modern software engineering principles to Organizational Intelligence through Guided Intelligence.
 
 ---
 
-*"Technology changes quickly. Helping people successfully adopt technology is the constant."*
+# Connect
+
+💼 LinkedIn
+
+https://www.linkedin.com/in/markasingh
+
+📅 Schedule a Conversation
+
+https://calendly.com/markasingh
+
+---
+
+*"Technology evolves continuously. Helping organizations understand, adopt, and confidently use technology remains the constant."*
