@@ -36,12 +36,12 @@ const sections = [
     ],
   },
   {
-    title: "Artificial Intelligence and Guided Decision Making",
+    title: "Applied AI Engineering",
     body: [
       "Artificial intelligence represents another major technology transition.",
       "While the capabilities are new, many of the adoption challenges are familiar. Organizations are evaluating trust, workflow integration, governance, cost, operational impact, and user adoption.",
       "The same principles that shaped previous technology transitions continue to apply: reduce ambiguity, improve understanding, and help people make informed decisions.",
-      "This perspective directly influenced my work exploring guided intelligence and structured decision support systems.",
+      "Those questions now inform my work designing AI-enabled applications and platforms and validating their behavior against defined requirements.",
     ],
   },
 ];

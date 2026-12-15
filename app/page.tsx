@@ -73,7 +73,7 @@ export default function Home() {
     href="/experience/professional-journey"
     className="inline-flex items-center rounded-full border border-cyan-500/40 px-6 py-3 font-semibold text-cyan-300 transition hover:border-cyan-400 hover:bg-cyan-500/10"
   >
-    Explore the Product Lifecycle →
+    Explore My Professional Journey →
   </Link>
 
   <Link
@@ -108,7 +108,7 @@ export default function Home() {
       body:
         "Twenty-two years inside an enterprise software company provided repeated exposure to how products move from vision to release, adoption, feedback, and continuous improvement.",
       note:
-        "Rather than working from a single vantage point, I experienced the software lifecycle across support, leadership, engineering collaboration, QA, documentation, customer education, solutions engineering, and customer advocacy.",
+        "I experienced the software lifecycle through technical support, support engineering leadership, and senior solutions engineering, working with R&D, QA, documentation, and customer education teams.",
       stages: ["Customer Need", "Product Vision", "Engineering", "Release", "Customer Adoption", "Feedback"],
       href: "/experience/professional-journey#product-lifecycle",
       cta: "Explore the Product Lifecycle →",

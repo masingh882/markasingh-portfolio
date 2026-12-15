@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import SiteNav from "../components/SiteNav";
 
 
@@ -104,7 +105,11 @@ return (
         </p>
       </section>
 
-<section className="mx-auto mt-24 max-w-5xl">
+<section
+  id="technology-lifecycle"
+  tabIndex={-1}
+  className="mx-auto mt-24 max-w-5xl scroll-mt-28"
+>
   <div className="mb-12">
     <p className="text-xs font-semibold uppercase tracking-[0.35em] text-cyan-400">
       Technology Lifecycle
@@ -243,23 +248,22 @@ Technology Changes. Human Challenges Don&apos;t.
   </p>
 
   <h3 className="mt-2 text-2xl font-bold text-white">
-    Guided Intelligence
+    Applied AI Engineering &amp; Platform Architecture
   </h3>
 
-  <p className="mt-2 text-sm font-semibold text-cyan-300">
-    Reducing ambiguity at scale.
-  </p>
-
   <p className="mt-4 text-sm leading-6 text-slate-300">
-    Artificial intelligence has accelerated research, learning, and
-    decision-making. My focus is not AI for its own sake, but how
-    structured guidance, knowledge synthesis, and human-centered workflows
-    help people navigate increasingly complex technology landscapes.
+    Years of troubleshooting, customer education, and solution evaluation
+    taught me to define problems clearly and check how systems behave. Today I
+    apply those lessons to software development, fictional enterprise modeling,
+    and organizational intelligence research.
   </p>
 
-  <p className="mt-4 text-sm text-slate-400">
-    ChatGPT • Gemini • AI-Assisted Research • Knowledge Synthesis • Guided Intelligence Framework Development
-  </p>
+  <Link
+    href="/experience"
+    className="mt-4 inline-block text-sm font-semibold text-cyan-300 underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300"
+  >
+    Explore my applied AI practice
+  </Link>
 </article>
 
   </div>
@@ -456,9 +460,8 @@ className="flex h-full flex-col rounded-2xl border border-slate-700/70 bg-slate-
           </p>
 
           <p className="mt-4 max-w-4xl text-sm leading-6 text-slate-300">
-            That perspective continues to shape my work today across solutions
-            engineering, customer advisory, operational leadership, and guided
-            intelligence initiatives.
+            That perspective carries into my current work in applied AI
+            engineering and platform architecture.
           </p>
         </div>
       </section>

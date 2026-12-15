@@ -5,7 +5,7 @@ const sections = [
   {
     title: "Leadership Through Growth",
     body: [
-      "For more than a decade, I held formal leadership responsibilities across technical support organizations supporting network management, secure file transfer, and messaging platforms.",
+      "I held formal leadership responsibilities across enterprise technical support organizations. These teams supported network management, secure file transfer, and messaging platforms.",
       "My responsibilities included hiring, coaching, performance management, career development, resource planning, escalation leadership, compensation advocacy, and coordination across engineering, QA, product management, documentation, sales, and executive leadership.",
       "My leadership journey began as a Team Lead before progressing into management responsibilities supporting multi-product technical organizations. Over time, I led teams supporting technologies including WhatsUp Gold, WS_FTP, MOVEit, and related products, helping engineers grow while balancing customer needs, business priorities, and organizational change.",
       "While products, technologies, and organizational structures evolved over the years, one lesson remained constant: organizations scale through people.",

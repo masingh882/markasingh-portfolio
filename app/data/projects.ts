@@ -1,16 +1,16 @@
 export const projects = [
   {
     title: "SALARA",
-    category: "Guided Intelligence Platform",
+    category: "Organizational Intelligence Runtime",
     year: "2026",
     description:
-      "Designed and built a Guided Intelligence platform that combines structured decision workflows, recommendation orchestration, and human expertise to reduce customer decision friction, improve lead quality, and guide customers toward confident next steps.",
+      "An Organizational Intelligence Runtime designed to compile organizational knowledge into governed, reusable intelligence.",
     technologies: [
       "Next.js",
       "TypeScript",
       "Vercel",
-      "AI Orchestration",
-      "Workflow Design"
+      "Platform Architecture",
+      "Knowledge Governance"
     ],
     url: "",
   },
@@ -20,7 +20,7 @@ export const projects = [
     category: "Business Platform",
     year: "2025-Present",
     description:
-      "Travel advisory business used as the proving ground for SALARA guidance workflows, lead intelligence, and customer journey design.",
+      "Travel advisory business with AI-assisted guided intake that organizes traveler preferences for advisor review.",
     technologies: [
       "Next.js",
       "Vercel",

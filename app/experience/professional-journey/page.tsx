@@ -1,5 +1,32 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import SiteNav from "../../components/SiteNav";
+
+const description =
+  "Mark A. Singh is a U.S. Army veteran with experience in support engineering leadership, senior solutions engineering, enterprise technology, cybersecurity, and applied AI engineering.";
+const journeyPath = "/experience/professional-journey";
+const socialTitle = "Professional Journey | Mark A. Singh";
+const socialImage = "/images/og/markasingh-og.jpg";
+
+export const metadata: Metadata = {
+  title: "Professional Journey",
+  description,
+  alternates: { canonical: journeyPath },
+  openGraph: {
+    title: socialTitle,
+    description,
+    url: journeyPath,
+    type: "website",
+    siteName: "Mark A. Singh",
+    images: [{ url: socialImage, width: 1200, height: 630, alt: "Mark A. Singh" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: socialTitle,
+    description,
+    images: [socialImage],
+  },
+};
 
 const recommendationCards = [
   {
@@ -57,17 +84,24 @@ export default function ProfessionalJourneyPage() {
 </h1>
 
           <p className="mt-6 text-xl font-semibold leading-8 text-cyan-300">
-            Military Logistics • Enterprise Support • R&D Collaboration •
-            Solutions Engineering • Cybersecurity • Business Building
+            U.S. Army Veteran · Support Engineering Leadership · Senior
+            Solutions Engineering · Cybersecurity · Applied AI Engineering
           </p>
 
           <p className="mt-6 max-w-4xl text-base leading-7 text-slate-300">
-            A professional journey shaped by more than two decades helping
-            organizations understand, adopt, support, and evolve technology —
-            from enterprise infrastructure and observability through
-            cybersecurity, cloud transformation, entrepreneurship, and
-            AI-assisted business workflows.
+            My career spans military logistics, systems administration,
+            enterprise software and cybersecurity. The experience of
+            investigating failures, clarifying requirements and helping
+            customers evaluate technology now informs how I design and validate
+            software and intelligence platforms.
           </p>
+
+          <a
+            href="#military-service"
+            className="mt-4 inline-block text-sm font-semibold text-cyan-300 underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300"
+          >
+            View U.S. Army service
+          </a>
         </section>
 
         <section className="mx-auto mt-16 max-w-5xl">
@@ -81,9 +115,17 @@ export default function ProfessionalJourneyPage() {
             </h2>
 
             <p className="mt-4 text-sm leading-6 text-slate-300">
-              Independent searches of my public professional footprint
-              consistently identify the same themes.
+              My public demonstrations, webinars, and technical writing show
+              how I explain enterprise technology to customers and industry
+              audiences.
             </p>
+
+            <Link
+              href="/evidence"
+              className="mt-4 inline-block text-sm font-semibold text-cyan-300 underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300"
+            >
+              Explore public evidence
+            </Link>
 
             <div className="mt-8 grid gap-6 md:grid-cols-2">
               {[
@@ -261,28 +303,47 @@ export default function ProfessionalJourneyPage() {
 
               <div className="mt-5 space-y-4 text-sm leading-6 text-slate-300">
                 <p>
-                  As a co-founder of Gallivanting Travel, I applied customer
-                  guidance, workflow design, and decision support to the travel
-                  planning experience.
+                  My entrepreneurial experience extended beyond technology into
+                  establishing a business in an emerging market. Through Mrs.
+                  Clean Inc., a business I established in Guyana, I gained
+                  firsthand experience navigating unfamiliar business
+                  environments, operational challenges and local market
+                  conditions.
                 </p>
 
                 <p>
-                  Rather than focusing on AI as a standalone technology, my work
-                  has centered on reducing ambiguity, improving decision quality,
-                  and creating practical systems that help people navigate
-                  increasingly complex choices.
+                  Artificial intelligence became a valuable resource
+                  throughout that experience, supporting research, business
+                  planning, branding and operational decision-making.
+                </p>
+
+                <p>
+                  As a co-founder of Gallivanting Travel, I subsequently
+                  applied customer guidance, workflow design and decision
+                  support to the travel planning experience.
+                </p>
+
+                <p>
+                  These experiences reinforced my interest in using technology
+                  to reduce ambiguity, improve decision quality and create
+                  practical systems that help people and organizations navigate
+                  complex challenges.
                 </p>
               </div>
 
               <ul className="mt-5 space-y-2 text-sm leading-6 text-slate-300">
                 <li>
-                  • Co-founded Gallivanting Travel, designing customer guidance
-                  workflows, service delivery processes, and digital customer
-                  experiences.
+                  • Established a business entity in Guyana, gaining firsthand
+                  experience in emerging-market entrepreneurship.
                 </li>
                 <li>
-                  • Applied AI-assisted research, workflow design, and structured
-                  guidance principles to real-world business challenges.
+                  • Applied AI-assisted research, planning and problem-solving
+                  to real-world business challenges.
+                </li>
+                <li>
+                  • Co-founded Gallivanting Travel, designing customer guidance
+                  workflows, service delivery processes and digital customer
+                  experiences.
                 </li>
               </ul>
             </article>
@@ -329,7 +390,7 @@ export default function ProfessionalJourneyPage() {
 
             <article className="rounded-2xl border border-slate-700/70 bg-slate-900/70 p-6">
               <h2 className="text-2xl font-bold text-white">
-                Progress Software
+                Ipswitch, Inc. / Progress Software
               </h2>
               <p className="mt-2 text-sm font-semibold text-cyan-300">
                 Senior Solutions Engineer • 2018 – 2022
@@ -377,7 +438,7 @@ export default function ProfessionalJourneyPage() {
 
             <article className="rounded-2xl border border-slate-700/70 bg-slate-900/70 p-6">
               <p className="mb-2 text-xs font-semibold uppercase tracking-[0.25em] text-cyan-400">
-                Ipswitch, Inc. / Progress Software
+                Ipswitch, Inc.
               </p>
 
               <h2 className="text-2xl font-bold text-white">
@@ -385,7 +446,7 @@ export default function ProfessionalJourneyPage() {
               </h2>
 
               <p className="mt-2 text-sm font-semibold text-cyan-300">
-                Senior Escalation Engineer & Technical Leadership Roles • 2008 –
+                Senior Escalation Engineer & Technical Leadership Roles • 2009 –
                 2018
               </p>
 
@@ -393,16 +454,37 @@ export default function ProfessionalJourneyPage() {
                 <p>
                   As Ipswitch expanded through acquisitions, enterprise growth,
                   and increasing product complexity, my responsibilities evolved
-                  from engineering-adjacent leadership into enterprise
+                  from technical support leadership into enterprise
                   escalation management, customer advocacy, product adoption, and
                   long-term customer success.
                 </p>
 
                 <p>
-                  I became a bridge between customer outcomes, product
-                  capabilities, and business objectives — helping organizations
-                  navigate complex technical challenges while ensuring they
-                  continued to realize value from their technology investments.
+                  During this period, I also returned to technical support
+                  management from 2015 to 2017. As Ipswitch consolidated its
+                  product-specific support organizations into a shared management
+                  structure, I transitioned back into Tier 3 Network Management.
+                </p>
+
+                <p>
+                  By then, my work supporting the integration of MOVEit and
+                  Dorian&apos;s Event Log Management technology had been
+                  completed, further broadening my experience across the
+                  enterprise software lifecycle.
+                </p>
+
+                <p>
+                  While serving in Tier 3 Network Management, I was invited by
+                  Sales Leadership to join the Solutions Engineering team. In
+                  May 2018, I transitioned into Solutions Engineering, bringing
+                  my background in technical leadership, enterprise
+                  troubleshooting, product integration and customer advocacy into
+                  a customer-facing pre-sales role.
+                </p>
+
+                <p>
+                  Ipswitch was subsequently acquired by Progress Software in
+                  2019.
                 </p>
 
                 <p>
@@ -421,20 +503,15 @@ export default function ProfessionalJourneyPage() {
                   environments.
                 </li>
                 <li>
-                  • Authored more than 60% of WhatsUp Gold knowledge base and
-                  training content.
+                  • Authored WhatsUp Gold knowledge-base articles and technical
+                  training materials.
                 </li>
                 <li>
-                  • Reduced support case generation by approximately 35% through
-                  customer education initiatives.
+                  • Led customer education initiatives to address recurring support
+                  issues.
                 </li>
                 <li>
-                  • Achieved approximately 75% customer retention while assisting
-                  at-risk accounts and renewal conversations.
-                </li>
-                <li>
-                  • Led support readiness and knowledge transfer following
-                  MOVEit and Dorian acquisitions.
+                  • Supported at-risk customer accounts and renewal initiatives.
                 </li>
               </ul>
             </article>
@@ -445,18 +522,18 @@ export default function ProfessionalJourneyPage() {
               </p>
 
               <h2 className="text-2xl font-bold text-white">
-                Foundation Years — R&D Embedded Leadership
+                Technical Support Leadership within R&amp;D
               </h2>
 
               <p className="mt-2 text-sm font-semibold text-cyan-300">
-                Technical Support Team Manager • 2002 – 2008
+                Technical Support Team Manager • 2001 – 2009
               </p>
 
               <div className="mt-5 space-y-4 text-sm leading-6 text-slate-300">
                 <p>
-                  Shortly after joining Ipswitch, I was promoted into a Team Lead
-                  role and later assumed multi-team management responsibilities
-                  as the organization expanded. As the company grew, I helped
+                  Soon after joining Ipswitch, I was promoted to Team Lead. I
+                  later assumed multi-team management responsibilities as the
+                  organization expanded. As the company grew, I helped
                   build the support organization through hiring, onboarding,
                   coaching, mentoring, and developing new engineers.
                 </p>
@@ -486,10 +563,6 @@ export default function ProfessionalJourneyPage() {
 
               <ul className="mt-5 space-y-3 text-sm text-slate-300">
                 <li>
-                  • Promoted to Team Lead within four months and later advanced
-                  into multi-team leadership responsibilities.
-                </li>
-                <li>
                   • Recruited, onboarded, trained, coached, and developed new
                   support engineers during periods of organizational growth.
                 </li>
@@ -513,6 +586,7 @@ export default function ProfessionalJourneyPage() {
 
 <section
   id="product-lifecycle"
+  tabIndex={-1}
   className="mx-auto mt-16 max-w-5xl scroll-mt-28"
 >
     <div className="rounded-2xl border border-cyan-500/30 bg-cyan-950/20 p-6">
@@ -612,12 +686,10 @@ export default function ProfessionalJourneyPage() {
 
   <div className="mt-10 rounded-2xl border border-cyan-500/30 bg-cyan-950/20 p-6">
     <p className="text-sm leading-7 text-slate-300">
-      Artificial intelligence represents the latest technology transition I have
-      experienced throughout my career. While the technologies continue to
-      evolve, the organizational patterns remain familiar. The challenge has
-      never been technology alone — it has consistently been helping
-      organizations understand change, adopt it with confidence, and realize
-      its business value.
+      Working across support, product, and pre-sales showed me where
+      requirements become unclear and where software needs to be validated
+      against real use. I apply those lessons today in AI-assisted software
+      engineering and platform architecture.
     </p>
 
     <p className="mt-5 text-lg font-semibold leading-8 text-white">
@@ -628,6 +700,7 @@ export default function ProfessionalJourneyPage() {
 
 <section
   id="organizational-lifecycle"
+  tabIndex={-1}
   className="mx-auto mt-16 max-w-5xl scroll-mt-28"
 >
   <div className="rounded-2xl border border-cyan-500/30 bg-cyan-950/20 p-6">
@@ -876,9 +949,13 @@ Patterns of Organizational Change
                 </ul>
               </article>
 
-              <article className="rounded-2xl border border-slate-700/70 bg-slate-950/40 p-5">
+              <article
+                id="military-service"
+                tabIndex={-1}
+                className="scroll-mt-28 rounded-2xl border border-slate-700/70 bg-slate-950/40 p-5"
+              >
                 <h2 className="text-xl font-bold text-white">
-                  United States Army
+                  U.S. Army Service
                 </h2>
                 <p className="mt-2 text-sm font-semibold text-cyan-300">
                   Automated Logistical Specialist 92A • 1994 – 1998
@@ -905,8 +982,8 @@ Patterns of Organizational Change
             {[
               [
                 "/experience",
-                "Experience",
-                "Return to current applications of my experience.",
+                "Practice",
+                "Explore my current applied AI engineering work.",
               ],
               [
                 "/portfolio",

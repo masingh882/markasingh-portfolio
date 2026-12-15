@@ -14,7 +14,7 @@ const sections = [
     title: "Working Inside the Information Flow",
     body: [
       "Early in my career, support engineers were generalists responsible for multiple product lines, including WhatsUp Gold, WS_FTP, and IMail. As the products became more sophisticated, specialization became necessary.",
-      "Within six months I was promoted to Team Lead, and my responsibilities shifted from primarily resolving support incidents to managing the flow of information between customers and R&D.",
+      "Soon after joining Ipswitch, I was promoted to Team Lead. My responsibilities shifted from primarily resolving support incidents to managing the flow of information between customers and R&D.",
       "Customers interacted with products in real-world environments. Support engineers had visibility into those deployments, which meant we often had the clearest view of how products were being used, where friction existed, and where assumptions inside the organization did not match operational reality.",
     ],
   },

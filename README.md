@@ -1,6 +1,6 @@
 # MarkASingh.com — Professional Portfolio
 
-Professional portfolio showcasing enterprise solutions engineering, technical leadership, Guided Intelligence, and modern software development.
+Professional portfolio showcasing senior solutions engineering, support engineering leadership, cybersecurity, applied AI engineering, and platform architecture.
 
 **Live Site:** https://www.markasingh.com
 
@@ -14,11 +14,11 @@ Rather than functioning as a traditional résumé, the site demonstrates how I c
 
 The portfolio documents more than two decades of experience across:
 
-- Enterprise Solutions Engineering
-- Technical Leadership
+- Senior Solutions Engineering
+- Support Engineering Leadership
 - Cybersecurity
 - Customer Success
-- AI & Guided Intelligence
+- Applied AI Engineering & Platform Architecture
 - Modern Software Development
 
 ---
@@ -31,7 +31,7 @@ It combines executive storytelling with modern web technologies to showcase:
 
 - Customer-first technical leadership
 - Enterprise architecture thinking
-- AI-enabled workflow design
+- AI-assisted software engineering and workflow design
 - Modern full-stack application development
 - Continuous learning and technical curiosity
 
@@ -50,12 +50,11 @@ It combines executive storytelling with modern web technologies to showcase:
 
 # Featured Areas
 
-- Enterprise Solutions Engineering
-- Guided Intelligence
+- Senior Solutions Engineering
+- Support Engineering Leadership
 - Organizational Intelligence
-- Enterprise Architecture
+- Applied AI Engineering & Platform Architecture
 - Customer Success
-- Technical Leadership
 - AI-assisted Workflows
 - Modern Web Development
 
@@ -67,7 +66,7 @@ It combines executive storytelling with modern web technologies to showcase:
 
 https://www.getsalara.com
 
-A deterministic Organizational Intelligence platform that enables organizations to acquire, govern, compile, publish, activate, and continuously evolve governed Organizational Intelligence.
+An Organizational Intelligence Runtime designed to compile organizational knowledge into governed, reusable intelligence.
 
 ---
 
@@ -75,7 +74,7 @@ A deterministic Organizational Intelligence platform that enables organizations 
 
 https://www.gallivantingtravel.com
 
-A customer-facing Guided Intelligence application demonstrating practical organizational guidance and intelligent travel experiences.
+A travel advisory business with AI-assisted guided intake that organizes traveler preferences for advisor review.
 
 ---
 
@@ -89,9 +88,9 @@ My primary GitHub profile, featuring open-source projects, technical experiments
 
 # About Me
 
-My career has spanned enterprise software, solutions engineering, cybersecurity, customer-facing technical leadership, and entrepreneurship.
+I am a U.S. Army veteran with experience in support engineering leadership, senior solutions engineering, enterprise software, and cybersecurity.
 
-Today I focus on helping organizations preserve understanding, govern knowledge, and apply modern software engineering principles to Organizational Intelligence through Guided Intelligence.
+My current work includes applied AI engineering, platform architecture, and organizational intelligence research.
 
 ---
 
