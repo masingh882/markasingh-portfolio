@@ -1,20 +1,32 @@
 import Link from "next/link";
 import SiteNav from "../components/SiteNav";
 
-const caseStudies = [
-
+const applicationProjects = [
   {
-  title: "GetSALARA",
-  label: "Guided Intelligence",
-  href: "https://getsalara.com",
-  challenge:
-    "Organizations repeatedly lose understanding across documents, conversations, policies, systems, and people. As a result, they spend time and money rediscovering and reinterpreting what they already know.",
-  approach:
-    "Developing Guided Intelligence as an emerging discipline and SALARA as its reference implementation—focused on transforming organizational knowledge into governed, reusable Organizational Intelligence that can be applied consistently across people, software, workflows, and AI.",
-  outcome:
-    "Created a public educational foundation—including the Guided Intelligence Handbook, Research Library, and Proof Space—to explain the discipline, demonstrate its application, and document the continuing evolution of the reference implementation.",
-},
+    title: "MarkASingh.com",
+    label: "Professional Representation",
+    href: "https://www.markasingh.com",
+    challenge:
+      "Traditional professional profiles no longer provided enough context to accurately represent decades of work across enterprise support, engineering collaboration, solutions engineering, cybersecurity, leadership, and entrepreneurship in the age of AI.",
+    approach:
+      "Built a modern professional platform using AI-assisted research, structured content development, GitHub, SEO, Open Graph optimization, and public evidence to create a more accurate digital representation.",
+    outcome:
+      "A more complete professional representation that gives recruiters, hiring managers, and business leaders better context before a conversation begins and makes public evidence available alongside the career narrative.",
+  },
+  {
+    title: "GetSALARA.com",
+    label: "Public Research Website",
+    href: "https://www.getsalara.com",
+    challenge:
+      "Create a public home for SALARA and the organizational intelligence research behind it.",
+    approach:
+      "Used AI-assisted design, development, and deployment to publish educational material and research documentation.",
+    outcome:
+      "The public site includes the Guided Intelligence Handbook, Research Library, and Proof Space.",
+  },
+];
 
+const businessProjects = [
   {
     title: "Gallivanting Travel",
     label: "Customer Engagement",
@@ -24,44 +36,30 @@ const caseStudies = [
     approach:
       "Designed an AI-assisted guided intake experience that helps travelers organize intent before advisor handoff, creating better context for the human expert.",
     outcome:
-      "A more structured customer journey that reduces ambiguity, improves handoff quality, and keeps the travel advisor at the center of the relationship.",
-  },
-  {
-    title: "Mrs. Clean Inc.",
-    label: "Business Formation",
-    href: "https://www.mrscleaninc.com",
-    challenge:
-      "Launching an industrial supply business in Guyana required navigating an emerging market shaped by oil-driven growth, import/export logistics, banking, licensing, approvals, supplier coordination, and limited local resources.",
-    approach:
-      "Applied AI-assisted research, documentation, marketing, sales enablement, website development, and administrative workflow support to compress the time required to move from opportunity to operational presence.",
-    outcome:
-      "Established the operational and digital foundation for a Guyanese Local Content Certified business, using AI to accelerate execution across cross-border logistics, licensing, supplier coordination, marketing, customer engagement, and day-to-day business operations within an emerging market.",
-  },
-  {
-    title: "MarkASingh.com",
-    label: "Professional Representation",
-    href: "https://www.markasingh.com",
-    challenge:
-    "Traditional professional profiles no longer provided enough context to accurately represent decades of work across enterprise support, engineering collaboration, solutions engineering, cybersecurity, leadership, and entrepreneurship in the age of AI.",
-   approach:
-      "Built a modern professional platform using AI-assisted research, structured content development, GitHub, SEO, Open Graph optimization, and public evidence to create a more accurate digital representation.",
-    outcome:
-      "A more complete professional representation that gives recruiters, hiring managers, and business leaders better context before a conversation begins while improving how AI interprets the broader work.",
+      "The intake organizes traveler preferences for the advisor handoff. The travel advisor leads the planning conversation.",
   },
 ];
 
 const stackItems = [
   [
-    "Modern Web Applications",
-    "Next.js, React, and TypeScript provide a fast, structured foundation for building professional, scalable web experiences.",
+    "AI-Assisted Architecture & Engineering",
+    "I use AI to explore design alternatives, prototype software, and develop applications. Next.js, React, and TypeScript provide the foundation for the web work shown here.",
   ],
   [
-    "Deployment & Version Control",
-    "GitHub and Vercel support rapid iteration, clean deployment, public artifacts, and professional development workflows.",
+    "Research & Development",
+    "I use technical research, prototypes, and representative data to investigate design questions. Compass One supplies organizational context and sample operational records for that work.",
   ],
   [
-    "AI-Assisted Execution",
-    "OpenAI and AI-assisted development workflows accelerate research, drafting, refinement, prototyping, and workflow design.",
+    "Software Validation & Testing",
+    "I review software against its requirements and use build checks, browser testing, and repository validation tooling where they fit the project.",
+  ],
+  [
+    "Repositories, Version Control & Deployment",
+    "Git and GitHub track changes and make public project artifacts available. Vercel supports web deployment.",
+  ],
+  [
+    "Human Authority & Technical Judgment",
+    "I define requirements, evaluate tradeoffs, and make the final technical decisions. In the travel workflow, the advisor leads the planning conversation.",
   ],
   [
     "Discoverability",
@@ -71,15 +69,6 @@ const stackItems = [
     "Measurement",
     "Analytics and Microsoft Clarity help observe how visitors interact with the experience and where improvements may be needed.",
   ],
-  [
-    "Human-in-the-Loop Design",
-    "The goal is not automation for its own sake. The goal is better context, better handoffs, and better human decisions.",
-  ],
-
-  [
-  "Public GitHub",
-  "A public GitHub presence demonstrates familiarity with modern development workflows, version control, AI-assisted collaboration, and transparent technical execution. It complements—not replaces—traditional leadership and solutions engineering experience.",
-],
 ];
 
 const principles = [
@@ -105,7 +94,7 @@ export default function ExperiencePage() {
       <main className="min-h-screen bg-[#020617] px-6 py-32 text-slate-100">
         <section className="mx-auto max-w-5xl">
           <p className="mb-3 text-xs font-semibold uppercase tracking-[0.35em] text-cyan-400">
-            Case Studies
+            Applied AI Engineering
           </p>
 
 <h1 className="max-w-4xl text-5xl font-bold tracking-tight sm:text-6xl">
@@ -113,24 +102,17 @@ export default function ExperiencePage() {
   <span className="text-cyan-300">Practice</span>
 </h1>
 
-<p className="mt-6 max-w-4xl text-xl font-semibold leading-8 text-white">
-  Real-world examples of combining AI, modern technology, and human
-  expertise to solve business problems.
-</p>
-
-          <p className="mt-6 max-w-4xl text-base leading-7 text-slate-300">
-Today&apos;s technology landscape is shaped by AI, but the challenge remains the same: understanding the problem before implementing the solution. Business value still depends on understanding the problem, creating clarity, and executing with discipline. Throughout my career, I have helped organizations navigate successive waves of technology transformation—from enterprise infrastructure and observability to cybersecurity, cloud, customer engagement, and now AI-assisted business workflows.
+          <p className="mt-6 max-w-4xl text-xl font-semibold leading-8 text-white">
+            My applied AI practice spans business enablement, application
+            engineering, enterprise modeling, and platform architecture.
           </p>
 
-<p className="mt-4 max-w-4xl text-base leading-7 text-slate-300">
-  I do not view AI as a replacement for expertise. I view it as an{" "}
-  <span className="font-semibold text-white">
-    execution multiplier
-  </span>
-  : a way to accelerate research, communication, workflow design,
-  content development, prototyping, and business operations so people
-  can spend more time making better decisions.
-</p>
+          <p className="mt-6 max-w-4xl text-base leading-7 text-slate-300">
+            I use AI to design customer workflows, build web applications,
+            model organizational information, and research how platforms can
+            compile and reuse that knowledge. I direct the work and evaluate
+            the results against each project’s requirements.
+          </p>
         </section>
 
 <section className="mx-auto mt-16 max-w-5xl">
@@ -144,7 +126,9 @@ Today&apos;s technology landscape is shaped by AI, but the challenge remains the
     </h2>
 
     <p className="mt-4 max-w-4xl text-sm leading-7 text-slate-300">
-Technology changes. Business objectives remain remarkably consistent. Every meaningful engagement begins by understanding the business problem before selecting the technology.
+      I start with the problem and define what the work needs to accomplish.
+      That may mean clarifying a customer handoff, modeling how an enterprise
+      owns and maintains documents, or defining requirements for a platform.
     </p>
 
     <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
@@ -167,93 +151,170 @@ Technology changes. Business objectives remain remarkably consistent. Every mean
     </div>
 
     <p className="mt-6 max-w-4xl text-sm leading-7 text-slate-300">
-      AI is not the starting point. It becomes valuable after the problem is
-      clearly understood, the desired outcome is defined, and the workflow is
-      designed around better human decisions.
+      AI assists with research, design, and implementation. I use technical
+      judgment to review the results and decide what to carry forward.
     </p>
   </div>
 </section>
 
-        <section className="mx-auto mt-16 max-w-5xl">
-          <div className="rounded-2xl border border-cyan-500/30 bg-cyan-950/20 p-6">
-            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.35em] text-cyan-400">
-              Current Applications
-            </p>
+        <h2 className="mx-auto mt-16 max-w-5xl text-3xl font-bold text-white">
+          From Business Workflows to Platform Architecture.
+        </h2>
 
-            <h2 className="text-2xl font-bold text-white">
-              Four Initiatives. One Operating Model.
-            </h2>
+        <section className="mx-auto mt-8 max-w-5xl rounded-2xl border border-cyan-500/30 bg-cyan-950/20 p-6">
+          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.35em] text-cyan-400">
+            Platform Architecture &amp; R&amp;D
+          </p>
+          <h2 className="text-3xl font-bold text-white">
+            Compile Once. Reuse with Confidence.
+          </h2>
+          <p className="mt-4 max-w-4xl text-sm leading-7 text-slate-300">
+            SALARA is my flagship engineering project, an original Organizational
+            Intelligence Runtime designed to compile organizational knowledge
+            into governed, reusable intelligence.
+          </p>
 
+          <h3 className="mt-6 text-sm font-semibold text-white">Engineering focus</h3>
+          <ul className="mt-3 list-disc space-y-1 pl-5 text-sm leading-6 text-slate-300">
+            <li>Platform architecture</li>
+            <li>Knowledge governance</li>
+            <li>Deterministic execution</li>
+            <li>Engineering research and validation</li>
+          </ul>
+
+          <a
+            href="https://www.getsalara.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-6 inline-flex rounded-full border border-cyan-500/40 px-5 py-3 text-sm font-semibold text-cyan-300 transition hover:bg-cyan-950/30 hover:text-white"
+          >
+            Explore SALARA ↗
+          </a>
+        </section>
+
+        <section className="mx-auto mt-16 max-w-5xl rounded-2xl border border-slate-700/70 bg-slate-900/70 p-6">
+          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.35em] text-cyan-400">
+            Enterprise Modeling &amp; Testbed Engineering
+          </p>
+          <h2 className="text-3xl font-bold text-white">
+            Engineering a Reference Enterprise with AI
+          </h2>
+          <p className="mt-4 max-w-4xl text-sm leading-7 text-slate-300">
+            Compass One is a fictional industrial technology enterprise I
+            developed using Claude. It provides a representative environment for
+            organizational intelligence research, knowledge acquisition,
+            validation, and demonstration.
+          </p>
+
+          <h3 className="mt-6 text-sm font-semibold text-white">
+            Repository snapshot from the December 15 review
+          </h3>
+          <ul className="mt-3 list-disc space-y-1 pl-5 text-sm leading-6 text-slate-300">
+            <li>Approximately 850 modeled employees</li>
+            <li>154 tracked repository files</li>
+            <li>Eight document-owning departments</li>
+            <li>
+              Seven document and operational content formats (Markdown, PDF,
+              Word, Excel, CSV, PowerPoint, and HTML)
+            </li>
+          </ul>
+
+          <h3 className="mt-6 text-sm font-semibold text-white">Engineering focus</h3>
+          <ul className="mt-3 list-disc space-y-1 pl-5 text-sm leading-6 text-slate-300">
+            <li>Enterprise information architecture</li>
+            <li>Organizational structure and governance</li>
+            <li>Document ownership and lifecycle</li>
+            <li>Representative operational records and business scenarios</li>
+            <li>Machine-readable registries and repository validation tooling</li>
+          </ul>
+
+          <a
+            href="https://github.com/masingh882/compass-one-reference-enterprise"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-6 inline-flex rounded-full border border-cyan-500/40 px-5 py-3 text-sm font-semibold text-cyan-300 transition hover:bg-cyan-950/30 hover:text-white"
+          >
+            View the Compass One repository ↗
+          </a>
+        </section>
+
+        {[
+          {
+            title: "Application & Web Engineering",
+            description: "MarkASingh.com and GetSALARA.com are examples of AI-assisted digital platform design, development, and deployment.",
+            projects: applicationProjects,
+          },
+          {
+            title: "AI-Enabled Business Operations",
+            description: "Gallivanting Travel uses AI-assisted intake to organize traveler preferences before the advisor handoff.",
+            projects: businessProjects,
+          },
+        ].map(({ title, description, projects }) => (
+          <section key={title} className="mx-auto mt-16 max-w-5xl">
+            <h2 className="text-3xl font-bold text-white">{title}</h2>
             <p className="mt-4 max-w-4xl text-sm leading-6 text-slate-300">
-The projects below are not presented as developer portfolio
-pieces. They are business case studies showing how customer
-understanding, structured guidance, modern technology,
-AI-assisted workflows, and practical execution can be combined
-to solve real business problems.
+              {description}
             </p>
-          </div>
-        </section>
+            <div className="mt-6 grid gap-6">
+              {projects.map((item) => (
+                <article
+                  key={item.title}
+                  className="rounded-2xl border border-slate-700/70 bg-slate-900/70 p-6 transition hover:border-cyan-500/60 hover:bg-cyan-950/20"
+                >
+                  <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
+                    <div>
+                      <p className="mb-2 text-xs font-semibold uppercase tracking-[0.3em] text-cyan-400">
+                        {item.label}
+                      </p>
 
-        <section className="mx-auto mt-10 max-w-5xl">
-          <div className="grid gap-6">
-            {caseStudies.map((item) => (
-              <article
-                key={item.title}
-                className="rounded-2xl border border-slate-700/70 bg-slate-900/70 p-6 transition hover:border-cyan-500/60 hover:bg-cyan-950/20"
-              >
-                <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
-                  <div>
-                    <p className="mb-2 text-xs font-semibold uppercase tracking-[0.3em] text-cyan-400">
-                      {item.label}
-                    </p>
+                      <h3 className="text-2xl font-bold text-white">
+                        {item.title}
+                      </h3>
+                    </div>
 
-                    <h3 className="text-2xl font-bold text-white">
-                      {item.title}
-                    </h3>
+                    <a
+                      href={item.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm font-semibold text-cyan-300 transition hover:text-white"
+                    >
+                      Visit {item.title} ↗
+                    </a>
                   </div>
 
-                  <a
-                    href={item.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-sm font-semibold text-cyan-300 transition hover:text-white"
-                  >
-                    Visit Project ↗
-                  </a>
-                </div>
+                  <div className="mt-6 grid gap-5 md:grid-cols-3">
+                    <div>
+                      <h4 className="text-sm font-semibold uppercase tracking-[0.2em] text-white">
+                        Business Challenge
+                      </h4>
+                      <p className="mt-3 text-sm leading-6 text-slate-300">
+                        {item.challenge}
+                      </p>
+                    </div>
 
-                <div className="mt-6 grid gap-5 md:grid-cols-3">
-                  <div>
-                    <h4 className="text-sm font-semibold uppercase tracking-[0.2em] text-white">
-                      Business Challenge
-                    </h4>
-                    <p className="mt-3 text-sm leading-6 text-slate-300">
-                      {item.challenge}
-                    </p>
-                  </div>
+                    <div>
+                      <h4 className="text-sm font-semibold uppercase tracking-[0.2em] text-white">
+                        AI-Assisted Approach
+                      </h4>
+                      <p className="mt-3 text-sm leading-6 text-slate-300">
+                        {item.approach}
+                      </p>
+                    </div>
 
-                  <div>
-                    <h4 className="text-sm font-semibold uppercase tracking-[0.2em] text-white">
-                      AI-Assisted Approach
-                    </h4>
-                    <p className="mt-3 text-sm leading-6 text-slate-300">
-                      {item.approach}
-                    </p>
+                    <div>
+                      <h4 className="text-sm font-semibold uppercase tracking-[0.2em] text-white">
+                        What Was Built
+                      </h4>
+                      <p className="mt-3 text-sm leading-6 text-slate-300">
+                        {item.outcome}
+                      </p>
+                    </div>
                   </div>
-
-                  <div>
-                    <h4 className="text-sm font-semibold uppercase tracking-[0.2em] text-white">
-                      Business Outcome
-                    </h4>
-                    <p className="mt-3 text-sm leading-6 text-slate-300">
-                      {item.outcome}
-                    </p>
-                  </div>
-                </div>
-              </article>
-            ))}
-          </div>
-        </section>
+                </article>
+              ))}
+            </div>
+          </section>
+        ))}
 
         <section className="mx-auto mt-16 max-w-5xl">
           <p className="mb-3 text-xs font-semibold uppercase tracking-[0.35em] text-cyan-400">
@@ -261,13 +322,12 @@ to solve real business problems.
           </p>
 
           <h2 className="max-w-3xl text-3xl font-bold text-white">
-            Technology Stack as Business Capability
+            Technology Stack &amp; Engineering Practices
           </h2>
 
           <p className="mt-4 max-w-4xl text-sm leading-6 text-slate-300">
-            The tools are not the story. The business capability they create is
-            the story. Each technology exists to support speed, clarity,
-            discoverability, measurement, or better human handoff.
+            These tools and practices support research, design, implementation,
+            and review across the projects on this page.
           </p>
 
           <div className="mt-8 grid gap-6 md:grid-cols-2">
@@ -352,9 +412,8 @@ to solve real business problems.
     <p className="mt-4 max-w-4xl text-sm leading-7 text-slate-300">
       MarkASingh.com is my professional platform for documenting how I help
       organizations navigate technology change. It brings together my
-      experience, leadership philosophy, public evidence, business
-      implementations, and the practical application of AI to real-world
-      business challenges.
+      experience, leadership philosophy, public evidence, and current work
+      in applied AI engineering and business enablement.
     </p>
 
     <p className="mt-4 max-w-4xl text-sm leading-7 text-slate-300">
@@ -368,33 +427,28 @@ to solve real business problems.
       {
         question: "What is MarkASingh.com?",
         answer:
-          "MarkASingh.com is my professional platform, bringing together more than twenty-five years of experience across enterprise support, engineering collaboration, solutions engineering, cybersecurity, leadership, entrepreneurship, and AI-assisted business transformation. It documents the ideas, experiences, and business implementations that have shaped my approach to helping organizations understand complexity, create clarity, and confidently adopt new technologies.",
+          "It is my professional website. It documents my enterprise technology experience, links to public evidence, and serves as an example of AI-assisted web design and development.",
       },
       {
-        question: "Why build this platform?",
+        question: "How do SALARA and Compass One relate?",
         answer:
-          "As technology continues to evolve, so do the ways professionals share their experience. I wanted a place where my professional journey, public work, business ventures, and current exploration of AI could be presented together with the context needed to better understand how I think, how I work, and how I help organizations navigate change.",
+          "SALARA is designed to compile organizational knowledge into governed, reusable intelligence. Compass One is a fictional industrial enterprise with representative documents, ownership records, and business scenarios for organizational intelligence research and validation.",
       },
       {
-        question: "How does AI fit into your work?",
+        question: "What can I explore on GetSALARA.com?",
         answer:
-          "I view AI as an execution multiplier rather than a replacement for expertise. It accelerates research, communication, documentation, workflow design, software development, and business operations while allowing people to spend more time applying judgment, experience, and strategic thinking. The goal is better decisions—not simply more automation.",
+          "GetSALARA.com is the public research website for SALARA. It hosts the Guided Intelligence Handbook, Research Library, and Proof Space.",
       },
-{
-  question: "Why are GetSALARA, Gallivanting Travel, and Mrs. Clean featured here?",
-  answer:
-    "These initiatives demonstrate how the same operating principles can be applied across different kinds of work. GetSALARA explores how organizations preserve and apply understanding, while Gallivanting Travel and Mrs. Clean show those principles in customer experience and business formation. Each begins with understanding the problem, creating clarity, applying technology appropriately, and enabling better decisions.",
-},
       {
-        question: "What is the common thread throughout your career?",
+        question: "How does Gallivanting Travel use AI?",
         answer:
-          "The technologies have changed dramatically—from client/server infrastructure to cloud computing, cybersecurity, enterprise SaaS, and artificial intelligence. The underlying challenge has remained consistent: helping organizations understand complexity, align stakeholders, and confidently move toward better decisions.",
+          "Its AI-assisted intake helps travelers organize preferences before speaking with an advisor. The advisor leads the planning conversation.",
       },
-{
-  question: "Where does this lead?",
-  answer:
-    "This platform continues to evolve as I explore the intersection of technology, Guided Intelligence, AI, customer engagement, and professional representation. As meaningful results emerge—from more accurate AI understanding to stronger professional conversations—they become part of the platform itself.\n\nMy long-term goal extends beyond documenting my own career. I believe every professional will eventually need to understand how AI interprets their digital presence, and I intend to document what works along the way.",
-},
+      {
+        question: "Who makes technical decisions in AI-assisted work?",
+        answer:
+          "I set the requirements, review the work, and make the final technical decisions. AI supports research, drafting, prototyping, and implementation.",
+      },
     ].map((item) => (
       <details
         key={item.question}
@@ -438,7 +492,7 @@ to solve real business problems.
       clarity, align stakeholders, and guide successful adoption. Throughout my
       career, that has been the common thread connecting customer support,
       engineering collaboration, enterprise solutions, leadership, and today&apos;s
-      AI-assisted business workflows.
+      applied AI engineering and business operations.
     </p>
 
     <div className="mt-8 rounded-xl border border-slate-700/70 bg-slate-900/70 p-6">

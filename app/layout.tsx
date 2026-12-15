@@ -23,7 +23,6 @@ const personSchema = {
     "https://www.linkedin.com/in/markasingh",
     "https://github.com/masingh882",
     "https://www.gallivantingtravel.com",
-    "https://www.mrscleaninc.com",
   ],
   jobTitle: [
     "Senior Solutions Engineer",

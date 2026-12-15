@@ -16,12 +16,12 @@ export default function SiteNav() {
 
   return (
     <header className="fixed left-0 top-0 z-50 w-full border-b border-slate-800/70 bg-[#020617]/90 backdrop-blur">
-      <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4 text-sm font-medium text-slate-300">
-        <Link href="/" className="text-base font-semibold tracking-tight text-white">
+      <nav className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-3 py-4 text-xs sm:px-6 sm:text-sm font-medium text-slate-300">
+        <Link href="/" className="whitespace-nowrap text-sm font-semibold tracking-tight text-white sm:text-base">
           Mark <span className="text-cyan-300">A.</span> Singh
         </Link>
 
-        <div className="flex gap-5">
+        <div className="flex flex-wrap justify-end gap-x-2 gap-y-1 sm:gap-x-5">
           {navItems.map((item) => {
             const isActive =
               item.href === "/"

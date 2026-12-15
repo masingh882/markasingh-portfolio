@@ -21,13 +21,6 @@ export const timeline = [
   },
 
   {
-    year: "2023-Present",
-    title: "Mrs. Clean",
-    description:
-      "Founder and operator supporting business growth and digital modernization.",
-  },
-
-  {
     year: "2025-Present",
     title: "Gallivanting Travel & SALARA",
     description:

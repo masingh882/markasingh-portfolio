@@ -259,32 +259,10 @@ export default function ProfessionalJourneyPage() {
                 Entrepreneurial Ventures & Business Building
               </h2>
 
-              <p className="mt-2 text-sm font-semibold text-cyan-300">
-                Co-Founder • 2023 – Present
-              </p>
-
               <div className="mt-5 space-y-4 text-sm leading-6 text-slate-300">
                 <p>
-                  This chapter of my career has focused on applying the same
-                  principles that guided my work in enterprise technology —
-                  customer understanding, operational clarity, workflow design,
-                  and decision support — to building businesses from the ground
-                  up.
-                </p>
-
-                <p>
-                  As a co-founder of Mrs. Clean Inc. in Guyana, I helped
-                  establish a Local Content Certified business serving
-                  commercial and industrial customers. Building the company
-                  required navigating supplier relationships, operational
-                  processes, digital presence, and the realities of launching
-                  and growing a business in an emerging market.
-                </p>
-
-                <p>
-                  In parallel, I co-founded Gallivanting Travel, applying
-                  customer guidance, workflow design, and decision-support
-                  principles to create a more thoughtful and personalized travel
+                  As a co-founder of Gallivanting Travel, I applied customer
+                  guidance, workflow design, and decision support to the travel
                   planning experience.
                 </p>
 
@@ -297,11 +275,6 @@ export default function ProfessionalJourneyPage() {
               </div>
 
               <ul className="mt-5 space-y-2 text-sm leading-6 text-slate-300">
-                <li>
-                  • Co-founded and helped launch Mrs. Clean Inc., a Guyanese
-                  Local Content Certified supplier serving commercial and
-                  industrial markets.
-                </li>
                 <li>
                   • Co-founded Gallivanting Travel, designing customer guidance
                   workflows, service delivery processes, and digital customer

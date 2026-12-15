@@ -29,18 +29,4 @@ export const projects = [
     ],
     url: "",
   },
-
-  {
-    title: "Mrs. Clean",
-    category: "Business Operations",
-    year: "2023-Present",
-    description:
-      "Built operational, marketing, and digital systems supporting an industrial cleaning products business in Guyana.",
-    technologies: [
-      "AI Content Workflows",
-      "Catalog Development",
-      "Website Development"
-    ],
-    url: "",
-  },
 ];
