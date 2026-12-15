@@ -29,7 +29,7 @@ export default function Home() {
 
             <div>
               <p className="mb-3 text-sm uppercase tracking-[0.3em] text-cyan-400">
-                Enterprise Technology · Technical Leadership · Applied AI
+                Enterprise Technology · Technical Leadership · Applied AI · U.S. Army Veteran
               </p>
 
               <h1 className="text-5xl font-bold leading-tight text-white">
