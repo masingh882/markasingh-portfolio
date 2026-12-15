@@ -196,18 +196,29 @@ export default function EvidencePage() {
             <h3 className="mt-6 font-semibold text-white">
               December 15, 2026 repository snapshot
             </h3>
-            <ul className="mt-3 grid gap-3 text-sm leading-6 text-slate-300 sm:grid-cols-2 lg:grid-cols-4">
+            <dl className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
               {[
-                "Approximately 850 modeled employees",
-                "154 tracked repository files",
-                "Eight document-owning departments",
-                "Seven document and operational content formats",
-              ].map((metric) => (
-                <li key={metric} className="rounded-xl border border-slate-700/70 bg-slate-950/60 p-3">
-                  {metric}
-                </li>
+                { value: "≈850", label: "Modeled employees", approximate: true },
+                { value: "154", label: "Tracked repository files" },
+                { value: "8", label: "Document-owning departments" },
+                { value: "7", label: "Document and operational content formats" },
+              ].map(({ value, label, approximate }) => (
+                <div
+                  key={label}
+                  className="flex flex-col-reverse justify-end gap-2 rounded-xl border border-slate-700/70 bg-slate-950/60 p-3"
+                >
+                  <dt className="text-sm leading-5 text-slate-300">{label}</dt>
+                  <dd className="text-3xl font-bold tabular-nums text-cyan-300 sm:text-4xl">
+                    {approximate ? (
+                      <>
+                        <span className="sr-only">Approximately 850</span>
+                        <span aria-hidden="true">{value}</span>
+                      </>
+                    ) : value}
+                  </dd>
+                </div>
               ))}
-            </ul>
+            </dl>
             <p className="mt-4 text-sm leading-6">
               <ArtifactLink
                 href={`${compassRepository}/tree/${compassRevision}`}

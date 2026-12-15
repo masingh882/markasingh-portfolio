@@ -46,6 +46,25 @@ It combines executive storytelling with modern web technologies to showcase:
 - Vercel
 - Vercel Analytics
 
+## Local development
+
+Use Node.js 24.24.0 and npm 11.21.3 for the tested baseline. The
+`.node-version` file records the Node version, and `package.json` specifies
+the supported Node and npm ranges.
+
+```sh
+npm ci
+npm run dev
+```
+
+Run `npm run lint`, `npm run build`, and `npx --no-install tsc --noEmit`
+before release. Use the committed lockfile for hosted builds.
+
+Portfolio photographs use responsive WebP files in `public/images/responsive`.
+The application disables Next.js runtime image optimization. Verify the image
+route and security headers on a production-equivalent hosting preview before
+publishing.
+
 ---
 
 # Featured Areas

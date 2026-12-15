@@ -1,5 +1,6 @@
 import Link from "next/link";
 import SiteNav from "./components/SiteNav";
+import StaticPhoto from "./components/StaticPhoto";
 
 export default function Home() {
 
@@ -14,9 +15,14 @@ export default function Home() {
         <div className="mx-auto max-w-6xl px-6 py-16">
           <section className="grid items-center gap-10 md:grid-cols-[320px_1fr]">
             <div>
-              <img
-                src="/images/headshots/mark-singh-hero.jpg"
+              <StaticPhoto
+                name="mark-singh-hero"
                 alt="Mark A. Singh"
+                width={3868}
+                height={4835}
+                widths={[320, 480, 640, 768, 960, 1440]}
+                sizes="(min-width: 768px) 320px, calc(100vw - 48px)"
+                priority
                 className="w-full rounded-2xl border border-slate-800"
               />
             </div>
@@ -162,12 +168,12 @@ export default function Home() {
       )}
 
       <div className="mt-6">
-        <Link
+        <a
           href={item.href}
           className="inline-flex rounded-full border border-cyan-500/40 px-5 py-3 text-sm font-semibold text-cyan-300 transition hover:bg-cyan-950/30 hover:text-white"
         >
           {item.cta}
-        </Link>
+        </a>
       </div>
     </div>
   ))}

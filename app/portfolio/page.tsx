@@ -1,4 +1,4 @@
-import Image from "next/image";
+import StaticPhoto from "../components/StaticPhoto";
 import Link from "next/link";
 import SiteNav from "../components/SiteNav";
 
@@ -365,8 +365,10 @@ className="flex h-full flex-col rounded-2xl border border-slate-700/70 bg-slate-
               key={item.title}
               className="overflow-hidden rounded-2xl border border-slate-700/70 bg-slate-900/80 shadow-xl shadow-black/20"
             >
-              <Image
-                src={item.image}
+              <StaticPhoto
+                name={item.image}
+                widths={item.imageWidths}
+                sizes="(min-width: 1200px) 368px, (min-width: 768px) calc((100vw - 96px) / 3), calc(100vw - 48px)"
                 alt={item.title}
                 width={800}
                 height={520}

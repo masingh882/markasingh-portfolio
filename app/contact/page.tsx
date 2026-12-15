@@ -1,4 +1,4 @@
-import Image from "next/image";
+import StaticPhoto from "../components/StaticPhoto";
 import Link from "next/link";
 import SiteNav from "../components/SiteNav";
 
@@ -220,12 +220,14 @@ Let&apos;s Start the{" "}
     </div>
 
     <div className="overflow-hidden rounded-2xl border border-slate-700/70 bg-slate-950/40">
-      <Image
-        src="/images/headshots/mark-singh-contact.jpg"
+      <StaticPhoto
+        name="mark-singh-contact"
+        widths={[384, 640, 768]}
+        sizes="(min-width: 768px) 340px, calc(100vw - 114px)"
         alt="Mark A. Singh"
         width={640}
         height={820}
-className="h-[380px] w-full object-cover object-center"
+        className="h-[380px] w-full object-cover object-center"
         priority
       />
     </div>
