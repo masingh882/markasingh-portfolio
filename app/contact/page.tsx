@@ -58,14 +58,15 @@ Let&apos;s Start the{" "}
 
             <div className="mt-6 grid gap-3 text-base leading-6 text-slate-300 md:grid-cols-2">
               <ul className="space-y-2">
-                <li>• Solutions Engineering Leadership</li>
+                <li>• Senior Solutions Engineering</li>
+                <li>• Support Engineering Leadership</li>
                 <li>• Customer Success & Technology Adoption</li>
                 <li>• Product Feedback & Voice of Customer Programs</li>
                 <li>• Infrastructure, Security & Observability</li>
               </ul>
 
               <ul className="space-y-2">
-                <li>• AI Adoption & Guided Intelligence</li>
+                <li>• Applied AI &amp; Platform Architecture</li>
                 <li>• Technology Modernization Initiatives</li>
                 <li>• Team Building & Cross-Functional Collaboration</li>
                 <li>• Public Speaking & Technical Education</li>
@@ -87,11 +88,12 @@ Let&apos;s Start the{" "}
               </p>
 
               <p>
-                That has included supporting enterprise customers, collaborating
-                with engineering teams, leading technical escalations, presenting
-                solutions to executive audiences, advising organizations through
-                technology transitions, and exploring how AI can improve
-                understanding and decision-making.
+                In senior solutions engineering, I presented solutions to
+                executive audiences and advised organizations through technology
+                transitions. In support engineering leadership, I led technical
+                escalations and worked with engineering teams to address customer
+                needs. My current work includes applied AI engineering and
+                platform architecture.
               </p>
 
               <p>
@@ -113,14 +115,14 @@ Let&apos;s Start the{" "}
           Mark <span className="text-cyan-300">A.</span> Singh
         </p>
 <p className="font-medium text-cyan-300">
-  Helping Organizations Navigate Technology Change
+  Enterprise Technology · Technical Leadership · Applied AI
 </p>
         <p>
           Senior Solutions Engineer
           <br />
-          Technology Advisor
+          Support Engineering Leadership
           <br />
-          Customer & Engineering Advocate
+          Applied AI Engineering &amp; Platform Architecture
         </p>
 
         <p>Coral Springs, Florida</p>
@@ -178,15 +180,14 @@ Let&apos;s Start the{" "}
               markasingh.com ↗
             </a>
           </p>
-                      <p>
-              Guided Intelligence:{" "}
+            <p>
               <a
                 href="https://getsalara.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-semibold text-cyan-300 transition hover:text-cyan-200"
               >
-                getsalara.com ↗
+                SALARA ↗
               </a>
             </p>
         </div>

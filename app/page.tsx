@@ -23,7 +23,7 @@ export default function Home() {
 
             <div>
               <p className="mb-3 text-sm uppercase tracking-[0.3em] text-cyan-400">
-                Helping Organizations Navigate Technology Change
+                Enterprise Technology · Technical Leadership · Applied AI
               </p>
 
               <h1 className="text-5xl font-bold leading-tight text-white">
@@ -38,20 +38,28 @@ export default function Home() {
               </p>
 
               <p className="mt-5 max-w-3xl leading-relaxed text-slate-300">
-                My work spans enterprise support, R&amp;D collaboration,
-                solutions engineering, customer education, cybersecurity,
-                business formation, and AI-assisted workflows—all centered on
-                translating technical complexity into practical business
-                decisions.
+                My experience spans senior solutions engineering, support
+                engineering leadership, enterprise software, R&amp;D collaboration,
+                customer education, cybersecurity, and business formation—all
+                centered on translating technical complexity into practical
+                business decisions.
               </p>
 
-               <p className="mt-5 max-w-3xl leading-relaxed text-slate-300">
-                  My current work includes developing <span className="font-semibold text-white">Guided Intelligence</span>,
-                  an emerging discipline focused on preserving organizational understanding
-                  and applying it consistently across people, software, and AI. The public
-                  Handbook, Research Library, and Proof Space document this work as it
-                  continues to evolve.
+              <p className="mt-5 max-w-3xl leading-relaxed text-slate-300">
+                Today, I extend that experience into applied AI engineering—from
+                business workflows and software applications to the architecture
+                and development of original technology platforms.
               </p>
+
+              <div className="mt-6">
+                <h2 className="text-xl font-semibold text-white">
+                  SALARA — Compile Once. Reuse with Confidence.
+                </h2>
+                <p className="mt-2 max-w-3xl leading-relaxed text-slate-300">
+                  An Organizational Intelligence Runtime designed to compile
+                  organizational knowledge into governed, reusable intelligence.
+                </p>
+              </div>
 
 <div className="mt-8 flex flex-wrap gap-4">
   <Link
@@ -74,7 +82,7 @@ export default function Home() {
     rel="noopener noreferrer"
     className="inline-flex items-center rounded-full border border-cyan-500/40 px-6 py-3 font-semibold text-cyan-300 transition hover:border-cyan-400 hover:bg-cyan-500/10"
   >
-    Explore Guided Intelligence →
+    Discover SALARA →
   </Link>
 </div>
 
@@ -173,21 +181,19 @@ export default function Home() {
               </p>
 
               <h2 className="text-3xl font-bold text-white">
-                AI as the Latest Technology Transition
+                Applied AI Architecture, Engineering & Validation
               </h2>
 
               <p className="mt-5 max-w-4xl leading-relaxed text-slate-300">
-                I do not view AI as a replacement for expertise. I view it as an
-                execution multiplier: a way to accelerate research,
-                communication, workflow design, prototyping, and business
-                operations while keeping human judgment at the center.
+                I design AI-enabled applications and platforms, define how
+                their components fit together, and translate those architectural
+                decisions into software.
               </p>
 
               <p className="mt-4 max-w-4xl leading-relaxed text-slate-300">
-                The same adoption patterns I observed across earlier technology
-                waves are appearing again with AI. Organizations need clarity,
-                context, trusted guidance, and practical ways to integrate new
-                capabilities into real workflows.
+                I validate how systems behave against defined requirements and
+                representative scenarios, using the results to guide design and
+                implementation decisions.
               </p>
             </div>
           </section>

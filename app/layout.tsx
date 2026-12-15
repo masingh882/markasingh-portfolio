@@ -26,14 +26,17 @@ const personSchema = {
     "https://www.mrscleaninc.com",
   ],
   jobTitle: [
-    "Solutions Engineering Leader",
-    "Enterprise Solutions Engineer",
+    "Senior Solutions Engineer",
     "Customer Technology Advisor",
     "Technical Leadership Professional",
   ],
   knowsAbout: [
     "Solutions Engineering",
     "Technical Leadership",
+    "Support Engineering Leadership",
+    "Applied AI Engineering",
+    "Platform Architecture",
+    "Organizational Intelligence",
     "Customer Success",
     "Technology Adoption",
     "Cybersecurity",
@@ -46,16 +49,20 @@ const personSchema = {
   ],
 };
 
+const siteTitle =
+  "Mark A. Singh | Enterprise Technology, Technical Leadership & Applied AI";
+const siteDescription =
+  "Mark A. Singh brings senior solutions engineering and support engineering leadership experience in enterprise software and cybersecurity to applied AI engineering, platform architecture, and organizational intelligence.";
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.markasingh.com"),
 
   title: {
-    default: "Mark A. Singh | Helping Organizations Navigate Technology Change",
+    default: siteTitle,
     template: "%s | Mark A. Singh",
   },
 
-  description:
-    "Senior Solutions Engineer helping organizations navigate technology change through customer understanding, technical leadership, enterprise software experience, and business alignment.",
+  description: siteDescription,
 
   applicationName: "Mark A. Singh",
   authors: [{ name: "Mark A. Singh" }],
@@ -68,9 +75,8 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "Mark A. Singh | Helping Organizations Navigate Technology Change",
-    description:
-      "Professional portfolio of Mark A. Singh, Senior Solutions Engineer focused on connecting customers, technology teams, and business outcomes.",
+    title: siteTitle,
+    description: siteDescription,
     url: "https://www.markasingh.com",
     siteName: "Mark A. Singh",
     type: "website",
@@ -86,9 +92,8 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Mark A. Singh | Helping Organizations Navigate Technology Change",
-    description:
-      "Senior Solutions Engineer focused on connecting customers, technology teams, and business outcomes.",
+    title: siteTitle,
+    description: siteDescription,
     images: ["/images/og/markasingh-og.jpg"],
   },
 };
