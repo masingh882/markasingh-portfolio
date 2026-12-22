@@ -34,7 +34,7 @@ const businessProjects = [
     challenge:
       "Travel planning often begins with uncertainty. Customers may know they want a meaningful trip, but not yet know how to translate preferences, budget, timing, occasion, and travel style into a clear planning conversation.",
     approach:
-      "Designed an AI-assisted guided intake experience that helps travelers organize intent before advisor handoff, creating better context for the human expert.",
+      "Designed an AI-assisted guided intake experience that helps travelers organize intent before advisor handoff, creating better context for the human expert. Early development predated the formal methodology and involved manually integrating ChatGPT-generated code into Visual Studio Code.",
     outcome:
       "The intake organizes traveler preferences for the advisor handoff. The travel advisor leads the planning conversation.",
   },
@@ -42,8 +42,11 @@ const businessProjects = [
 
 const stackItems = [
   [
-    "AI-Assisted Architecture & Engineering",
-    "I use AI to explore design alternatives, prototype software, and develop applications. Next.js, React, and TypeScript provide the foundation for the web work shown here.",
+    "AI Architecture & Engineering",
+    "My engineering practice has evolved from conversational AI-assisted coding into a structured, multi-model development methodology.",
+    "Within the SALARA engineering workflow, I use ChatGPT for architectural research and coordination, Codex for repository-aware implementation, and Claude for independent technical challenge and verification.",
+    "The approach combines AI capabilities with human-directed requirements, controlled implementation, testing, security considerations, and evidence-based acceptance.",
+    "Next.js, React, and TypeScript support much of the web application work shown here, while platform architecture is evaluated according to each component's requirements.",
   ],
   [
     "Research & Development",
@@ -157,6 +160,60 @@ export default function ExperiencePage() {
   </div>
 </section>
 
+        <section
+          aria-labelledby="capability-first-ai-engineering"
+          className="mx-auto mt-16 max-w-5xl rounded-2xl border border-cyan-500/30 bg-cyan-950/20 p-6"
+        >
+          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.35em] text-cyan-400">
+            Applied AI Engineering Research
+          </p>
+          <h2 id="capability-first-ai-engineering" className="text-3xl font-bold text-white">
+            Capability-First AI Engineering
+          </h2>
+          <div className="mt-4 max-w-4xl space-y-4 text-sm leading-7 text-slate-300">
+            <p>
+              As my work evolved from AI-assisted business applications to more
+              complex software and platform engineering, I began investigating a
+              broader question:
+            </p>
+            <p className="font-semibold text-white">
+              Could the engineering capabilities of frontier AI models be
+              organized into a repeatable methodology for designing,
+              implementing, and independently verifying technology solutions?
+            </p>
+            <p>
+              This exploration led to Capability-First AI Engineering, a
+              human-governed, multi-model approach developed through practical
+              engineering research.
+            </p>
+            <p>
+              The methodology assigns distinct responsibilities to available AI
+              engineering capabilities, including architectural reasoning,
+              repository-aware implementation, independent design challenge,
+              and adversarial verification.
+            </p>
+            <p>Its foundation includes:</p>
+            <ul className="list-disc space-y-1 pl-5">
+              <li>Specialized AI engineering roles</li>
+              <li>Contract-driven development</li>
+              <li>Deterministic acceptance criteria</li>
+              <li>Independent technical verification</li>
+              <li>Evidence preservation and provenance</li>
+              <li>Human decision authority</li>
+            </ul>
+            <p>
+              Rather than recreating capabilities already available through
+              frontier AI models, the approach seeks to make disciplined use of
+              existing intelligence while remaining adaptable as the technology
+              advances.
+            </p>
+            <p>
+              SALARA serves as the primary engineering case study through which
+              this methodology continues to be evaluated and refined.
+            </p>
+          </div>
+        </section>
+
         <h2 className="mx-auto mt-16 max-w-5xl text-3xl font-bold text-white">
           From Business Workflows to Platform Architecture.
         </h2>
@@ -172,6 +229,13 @@ export default function ExperiencePage() {
             SALARA is my flagship engineering project, an original Organizational
             Intelligence Runtime designed to compile organizational knowledge
             into governed, reusable intelligence.
+          </p>
+
+          <p className="mt-4 max-w-4xl text-sm leading-7 text-slate-300">
+            SALARA also serves as the primary engineering environment for
+            evaluating Capability-First AI Engineering, including specialized
+            model responsibilities, contract-driven implementation, independent
+            verification, and evidence-based acceptance.
           </p>
 
           <h3 className="mt-6 text-sm font-semibold text-white">Engineering focus</h3>
@@ -201,7 +265,8 @@ export default function ExperiencePage() {
           </h2>
           <p className="mt-4 max-w-4xl text-sm leading-7 text-slate-300">
             Compass One is a fictional industrial technology enterprise I
-            developed using Claude. It provides a representative environment for
+            developed using Claude in a separate engineering assignment. It provides
+            a representative environment for
             organizational intelligence research, knowledge acquisition,
             validation, and demonstration.
           </p>
@@ -218,6 +283,13 @@ export default function ExperiencePage() {
               Word, Excel, CSV, PowerPoint, and HTML)
             </li>
           </ul>
+
+          <p className="mt-4 max-w-4xl text-sm leading-7 text-slate-300">
+            SALARA also serves as the primary engineering environment for
+            evaluating Capability-First AI Engineering, including specialized
+            model responsibilities, contract-driven implementation, independent
+            verification, and evidence-based acceptance.
+          </p>
 
           <h3 className="mt-6 text-sm font-semibold text-white">Engineering focus</h3>
           <ul className="mt-3 list-disc space-y-1 pl-5 text-sm leading-6 text-slate-300">
@@ -331,15 +403,17 @@ export default function ExperiencePage() {
           </p>
 
           <div className="mt-8 grid gap-6 md:grid-cols-2">
-            {stackItems.map(([title, text]) => (
+            {stackItems.map(([title, ...paragraphs]) => (
               <div
                 key={title}
                 className="rounded-2xl border border-slate-700/70 bg-slate-900/70 p-5"
               >
                 <h3 className="text-lg font-bold text-white">{title}</h3>
-                <p className="mt-3 text-sm leading-6 text-slate-300">
-                  {text}
-                </p>
+                {paragraphs.map((paragraph) => (
+                  <p key={paragraph} className="mt-3 text-sm leading-6 text-slate-300">
+                    {paragraph}
+                  </p>
+                ))}
               </div>
             ))}
           </div>
