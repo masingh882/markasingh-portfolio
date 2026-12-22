@@ -284,13 +284,6 @@ export default function ExperiencePage() {
             </li>
           </ul>
 
-          <p className="mt-4 max-w-4xl text-sm leading-7 text-slate-300">
-            SALARA also serves as the primary engineering environment for
-            evaluating Capability-First AI Engineering, including specialized
-            model responsibilities, contract-driven implementation, independent
-            verification, and evidence-based acceptance.
-          </p>
-
           <h3 className="mt-6 text-sm font-semibold text-white">Engineering focus</h3>
           <ul className="mt-3 list-disc space-y-1 pl-5 text-sm leading-6 text-slate-300">
             <li>Enterprise information architecture</li>
